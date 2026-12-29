@@ -27,7 +27,8 @@ export async function raceBehind<T>(admin: pg.Pool, lockSql: string, calls: (() 
     await holder.query('commit');
     return await Promise.all(running);
   } finally {
-    holder.release(true);
+    await holder.query('rollback'); // does nothing after the commit
+    holder.release();
   }
 }
 
