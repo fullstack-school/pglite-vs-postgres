@@ -1,0 +1,7 @@
+Model name:                              Intel(R) Xeon(R) 6975P-C
+Postgres 18.7, 100 rounds each
+2 buyers, new pool         caught in 87
+10 buyers, new pool        caught in 86
+2 buyers, warm pool        caught in 100
+10 buyers, warm pool       caught in 100
+2 buyers, behind a lock    caught in 100

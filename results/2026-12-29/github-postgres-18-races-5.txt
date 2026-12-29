@@ -1,0 +1,7 @@
+Model name:                              AMD EPYC 9V45 96-Core Processor
+Postgres 18.7, 100 rounds each
+2 buyers, new pool         caught in 80
+10 buyers, new pool        caught in 82
+2 buyers, warm pool        caught in 100
+10 buyers, warm pool       caught in 100
+2 buyers, behind a lock    caught in 100
