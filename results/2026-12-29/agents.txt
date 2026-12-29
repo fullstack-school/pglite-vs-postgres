@@ -1,0 +1,32 @@
+Rounds with a failing test, of 5
+run   bug planted   PGlite  Postgres
+run1  as written    0       5
+run1  stock check   0       5
+run1  job claim     0       5
+run2  as written    0       0
+run2  stock check   0       4
+run2  job claim     0       5
+run3  as written    0       0
+run3  stock check   0       5
+run3  job claim     0       5
+run4  as written    0       0
+run4  stock check   0       5
+run4  job claim     0       5
+run5  as written    0       0
+run5  stock check   0       2
+run5  job claim     0       5
+run6  as written    0       0
+run6  stock check   0       4
+run6  job claim     0       5
+
+Tests that failed on Postgres:
+  workers claim each job once, oldest first
+  a burst of requests never oversells
+  a burst of claims never hands out the same job twice
+  many orders at once never oversell
+  workers claim the oldest waiting job, each job once
+  never oversells when many requests arrive at once
+  never gives the same job to two workers
+  many requests at once never oversell
+  workers claim the oldest job first and never share one
+  many simultaneous orders never oversell

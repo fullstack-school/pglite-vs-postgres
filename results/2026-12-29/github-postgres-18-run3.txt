@@ -1,0 +1,25 @@
+Model name:                              INTEL(R) XEON(R) PLATINUM 8573C
+v24.22.3
+                pglite    matched   socket    postgres  
+Postgres        19.0      18.7      19.0      18.7      
+oversell        missed    missed    missed    caught    
+claim           missed    missed    missed    caught    
+deadlock        missed    missed    missed    caught    
+timeout         missed    missed    missed    caught    
+version         missed    caught    missed    caught    
+sort            missed    caught    missed    caught    
+types           missed    caught    caught    caught    
+outside         hangs     hangs     hangs     caught    
+no-transaction  caught    caught    caught    caught    
+Postgres 18.7, 100 rounds each
+2 buyers, new pool         caught in 95
+10 buyers, new pool        caught in 80
+2 buyers, warm pool        caught in 100
+10 buyers, warm pool       caught in 100
+2 buyers, behind a lock    caught in 100
+Postgres 18.7, median ms per test
+PGlite.create()                       1262.6
+PGlite clone()                         206.2
+PGlite, tables emptied                   5.6
+Postgres, tables emptied                 8.6
+Postgres, database from a template      48.9

@@ -2,6 +2,13 @@
   "name": "pglite-vs-postgres",
   "title": "PGlite vs Postgres: which bugs your tests miss",
   "article": "https://fullstack.school/pglite-vs-postgres/",
-  "measured": { "on": "", "items": [] },
+  "measured": {
+    "on": "29 Dec 2026, GitHub ubuntu-24.04 runners, Node 24.22.3, PGlite 0.6.4, Postgres 18.7; agent suites on an AMD EPYC 7B13, Node 24.23.0",
+    "items": [
+      { "value": "7 of 9", "label": "planted bugs PGlite let through as installed; 4 once it was set up like production" },
+      { "value": "0 of 60", "label": "runs of six Claude Code PGlite suites that failed with a lock missing from the code" },
+      { "value": "80 to 95 of 100", "label": "rounds in which a plain race test caught the oversell on real Postgres, with a new pool" }
+    ]
+  },
   "tryInXano": false
 }
